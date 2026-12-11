@@ -39,22 +39,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,392 · **Forks**: 213 · **Open issues**: 146 · **Contributors**: 31
+- **Stars**: 1,392 · **Forks**: 213 · **Open issues**: 147 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 41 · **Open PRs**: 26 · **Closed issues**: 54 · **Open issues**: 92 · **Commits**: 146
+- **Releases**: 0 · **Merged PRs**: 41 · **Open PRs**: 27 · **Closed issues**: 54 · **Open issues**: 93 · **Commits**: 146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 0 | 0 | 1 | 0 | 3 | 0 |
+| 30d | 2026-11-11 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 360d | 2025-12-16 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last720d | 2024-12-21 | 0 | 0 | 2 | 0 | 4 | 0 |
 
 ## Distribution status
 
@@ -79,4 +79,4 @@ Install metadata for s4cmd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:36:50Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:08:00Z._
