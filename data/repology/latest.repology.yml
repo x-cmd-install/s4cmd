@@ -1,22 +1,89 @@
-- repo: homebrew
+- repo: pypi
   srcname: s4cmd
+  binname: s4cmd
   visiblename: s4cmd
-  version: HEAD
+  version: 2.1.0
   origversion: null
-  status: rolling
-  summary: Super S3 command-line tool
-- repo: aur
-  srcname: s4cmd-python3-git
-  binname: s4cmd-python3-git
-  visiblename: s4cmd-python3-git
-  version: 132.80059bf
-  origversion: 132.80059bf-3
-  status: rolling
-  summary: Super S3 command line tool (git) for Python 3
+  status: newest
+  summary: Super S3 command line tool
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: s4cmd
+  binnames:
+    - s4cmd
+  visiblename: s4cmd
+  version: 2.1.0
+  origversion: 2.1.0+ds-2
+  status: newest
   maintainers:
-    - apetresc@aur
-  licenses:
-    - GPL
+    - satta@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: s4cmd
+  binnames:
+    - s4cmd
+  visiblename: s4cmd
+  version: 2.1.0
+  origversion: 2.1.0+ds-3
+  status: newest
+  maintainers:
+    - satta@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: s4cmd
+  binnames:
+    - s4cmd
+  visiblename: s4cmd
+  version: 2.1.0
+  origversion: 2.1.0+ds-4
+  status: newest
+  maintainers:
+    - satta@debian.org
+  categories:
+    - misc
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: s4cmd
+  binnames:
+    - s4cmd
+  visiblename: s4cmd
+  version: 2.0.1
+  origversion: 2.0.1+ds-1
+  status: outdated
+  maintainers:
+    - satta@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: s4cmd
+  binnames:
+    - s4cmd
+  visiblename: s4cmd
+  version: 2.1.0
+  origversion: 2.1.0+ds-2
+  status: newest
+  maintainers:
+    - satta@debian.org
+  categories:
+    - universe/misc
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: s4cmd
+  binnames:
+    - s4cmd
+  visiblename: s4cmd
+  version: 2.1.0
+  origversion: 2.1.0+ds-3
+  status: newest
+  maintainers:
+    - satta@debian.org
+  categories:
+    - misc
 - repo: debian_11
   subrepo: bullseye/main
   srcname: s4cmd
@@ -38,30 +105,6 @@
   visiblename: s4cmd
   version: 2.1.0
   origversion: 2.1.0+ds-2
-  status: newest
-  maintainers:
-    - satta@debian.org
-  categories:
-    - misc
-- repo: nix_stable_25_11
-  srcname: s4cmd
-  visiblename: s4cmd
-  version: 2.1.0
-  origversion: null
-  status: newest
-  summary: Super S3 command line tool
-  maintainers:
-    - bhipple@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: s4cmd
-  binnames:
-    - s4cmd
-  visiblename: s4cmd
-  version: 2.1.0
-  origversion: 2.1.0+ds-3
   status: newest
   maintainers:
     - satta@debian.org
@@ -164,6 +207,13 @@
   origversion: null
   status: newest
   summary: Super S3 command-line tool
+- repo: homebrew
+  srcname: s4cmd
+  visiblename: s4cmd
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Super S3 command-line tool
 - repo: kali_rolling
   subrepo: main
   srcname: s4cmd
@@ -226,6 +276,17 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_25_05
+  srcname: s4cmd
+  visiblename: s4cmd
+  version: 2.1.0
+  origversion: null
+  status: newest
+  summary: Super S3 command line tool
+  maintainers:
+    - bhipple@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
   srcname: s4cmd
   visiblename: s4cmd
   version: 2.1.0
@@ -334,79 +395,6 @@
     - satta@debian.org
   categories:
     - utils
-- repo: pypi
-  srcname: s4cmd
-  binname: s4cmd
-  visiblename: s4cmd
-  version: 2.1.0
-  origversion: null
-  status: newest
-  summary: Super S3 command line tool
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: s4cmd
-  binnames:
-    - s4cmd
-  visiblename: s4cmd
-  version: 2.1.0
-  origversion: 2.1.0+ds-2
-  status: newest
-  maintainers:
-    - satta@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: s4cmd
-  binnames:
-    - s4cmd
-  visiblename: s4cmd
-  version: 2.1.0
-  origversion: 2.1.0+ds-3
-  status: newest
-  maintainers:
-    - satta@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: s4cmd
-  binnames:
-    - s4cmd
-  visiblename: s4cmd
-  version: 2.1.0
-  origversion: 2.1.0+ds-4
-  status: newest
-  maintainers:
-    - satta@debian.org
-  categories:
-    - misc
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: s4cmd
-  binnames:
-    - s4cmd
-  visiblename: s4cmd
-  version: 2.0.1
-  origversion: 2.0.1+ds-1
-  status: outdated
-  maintainers:
-    - satta@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: s4cmd
-  binnames:
-    - s4cmd
-  visiblename: s4cmd
-  version: 2.1.0
-  origversion: 2.1.0+ds-2
-  status: newest
-  maintainers:
-    - satta@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: s4cmd
