@@ -49,26 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 360d | 2026-01-05 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last720d | 2025-01-10 | 0 | 0 | 2 | 0 | 4 | 0 |
-
-## Distribution status
-
-Reported by **40** distros on [repology.org](https://repology.org/project/s4cmd). **37** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.1.0` | ✅ latest |
-| Debian 14 | `2.1.0` | ✅ latest |
-| Debian 13 | `2.1.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `2.1.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.1.0` | ✅ latest |
-| Homebrew | `2.1.0` | ✅ latest |
-| Nix unstable | `2.1.0` | ✅ latest |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 360d | 2026-01-06 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last720d | 2025-01-11 | 0 | 0 | 2 | 0 | 4 | 0 |
 
 ## Improve this data
 
@@ -79,4 +65,4 @@ Install metadata for s4cmd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:29:50Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T05:51:29Z._
